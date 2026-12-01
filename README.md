@@ -25,8 +25,6 @@ An AI-powered Document Question Answering Bot built using a **Retrieval-Augmente
 | python-dotenv          | Latest           |
 | PyPDFLoader            | Latest           |
 
-
-
 ---
 
 # Project Structure
